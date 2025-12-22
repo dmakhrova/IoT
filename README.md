@@ -7,7 +7,7 @@ Internet of Things project
 
 ## Схема подключения (Tinkercad)
 
-![Alt text](circuit.png)
+![Alt text](main/circuit.png)
 
 > **Пины**:  
 > - Датчик влажности → `A0`  
