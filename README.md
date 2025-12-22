@@ -9,7 +9,7 @@ Internet of Things project
 
 ![Tinkercad Circuit](https://raw.githubusercontent.com/dmakhrova/IoT/main/circuit.png)
 
-> 💡 **Пины**:  
+> **Пины**:  
 > - Датчик влажности → `A0`  
 > - Насос (через транзистор) → `D9`  
 > - Красный LED → `D6`  
